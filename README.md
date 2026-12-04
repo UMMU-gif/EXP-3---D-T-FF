@@ -11,7 +11,7 @@ Half Adder:
 Half Subtractor:
 •	Difference = A ⊕ B
 •	Borrow = A' . B
-
+ 
 ### Files to be Created
 File name	Purpose
 half_add_sub.v	Arithmetic-circuit RTL
