@@ -149,7 +149,7 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ### Result
 
-Thus, the Half Adder and Half Subtractor were designed, implemented using Verilog HDL, successfully simulated using Synopsys VCS, and verified using Synopsys DVE.
+Thus, the Half Adder and Half Subtractor were designed, implemented using Verilog HDL, successfully simulated using Synopsys VCS, and verified using Synopsys DVE. 
 
 
 
